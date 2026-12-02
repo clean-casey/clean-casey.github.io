@@ -98,7 +98,8 @@ h2 {
     repeat(5, minmax(2.7rem, auto))
     1.5rem 1.5rem
     minmax(2.7rem, auto)
-    minmax(2.8rem, auto)
+    1.5rem
+    minmax(2.6rem, auto)
     minmax(2.8rem, auto);
   gap: 3px;
   margin-top: 0.4rem;
