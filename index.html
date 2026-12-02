@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Casey R. Martinez</title>
   <meta name="description" content="Casey R. Martinez — data science, artificial intelligence, and renewables. Houston, TX.">
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
   <header class="wrap">
@@ -17,80 +17,52 @@
 
   <section class="wrap" aria-labelledby="timeline-heading">
     <h2 id="timeline-heading">Career timeline</h2>
-    <ol class="timeline">
-      <li>
-        <p class="when">2005</p>
-        <article class="entry co-txst">
-          <p class="chip ph-found">Energy Foundations</p>
-          <h3>BS Physics</h3>
-          <p class="where">Texas State Univ. · San Marcos, TX</p>
-        </article>
-      </li>
-      <li>
-        <p class="when">2006</p>
-        <article class="entry co-solar">
-          <p class="chip ph-found">Energy Foundations</p>
-          <h3>PV System Installer</h3>
-          <p class="where">TX Solar Power · Austin, TX</p>
-        </article>
-      </li>
-      <li>
-        <p class="when">2007–2013</p>
-        <article class="entry co-helio">
-          <p class="chip ph-solar">Solar Manufacturing &amp; R&amp;D</p>
-          <h3>Process Engineer / Data Analyst</h3>
-          <p class="where">HelioVolt Corp. · Austin, TX</p>
-        </article>
-      </li>
-      <li>
-        <p class="when">2014 Q1–2017 Q2</p>
-        <article class="entry co-durcon">
-          <p class="chip ph-auto">Industrial Automation</p>
-          <h3>Manufacturing Engineer &amp; Industrial Automation Lead</h3>
-          <p class="where">DURCON · Taylor, TX</p>
-        </article>
-      </li>
-      <li>
-        <p class="when">2017 Q3–2020</p>
-        <article class="entry co-pattern">
-          <p class="chip ph-data">Data Science &amp; Renewables</p>
-          <h3>Senior Data Scientist</h3>
-          <p class="where">Pattern Energy · Houston, TX</p>
-          <p class="study">MS Data Science (AI), SMU · 2017–2018</p>
-        </article>
-      </li>
-      <li>
-        <p class="when">2021 Q1–2023 Q2</p>
-        <article class="entry co-edp">
-          <p class="chip ph-data">Data Science &amp; Renewables</p>
-          <h3>Data Science Mgr / Innovation Lead</h3>
-          <p class="where">EDP Renewables · Houston, TX</p>
-        </article>
-      </li>
-      <li>
-        <p class="when">2023 Q3–2025</p>
-        <article class="entry co-ci">
-          <p class="chip ph-lead">Leadership &amp; Startup</p>
-          <h3>Founder &amp; CEO</h3>
-          <p class="where">Clean Incentive · Houston, TX</p>
-        </article>
-      </li>
-      <li>
-        <p class="when">2025 Q4–2026</p>
-        <div class="split">
-          <article class="entry co-pattern">
-            <p class="chip ph-lead">Leadership &amp; Startup</p>
-            <h3>HIVE Contractor</h3>
-            <p class="where">Pattern Energy · Houston, TX</p>
-          </article>
-          <article class="entry co-bw">
-            <p class="chip ph-lead">Leadership &amp; Startup</p>
-            <h3>Co-Founder &amp; CEO</h3>
-            <p class="where">Brightwire AI · Houston, TX · 2026</p>
-          </article>
-        </div>
-      </li>
-    </ol>
+    <div class="ygantt" role="img" aria-label="Career timeline from 2005 to 2026. Each bar is one company and role, and it covers every year in that role.">
+      <div class="yh" style="grid-column:1;grid-row:1">Year</div>
+      <div class="yh" style="grid-column:2;grid-row:1">Company and role</div>
+
+      <div class="yr" style="grid-column:1;grid-row:2">2005</div>
+      <div class="bar txst" style="grid-column:2;grid-row:2"><span class="org">Texas State Univ.</span><span class="role">BS Physics</span></div>
+
+      <div class="yr" style="grid-column:1;grid-row:3">2006</div>
+      <div class="bar solar dark" style="grid-column:2;grid-row:3"><span class="org">TX Solar Power</span><span class="role">PV System Installer</span></div>
+
+      <div class="yr" style="grid-column:1;grid-row:4">2007</div>
+      <div class="yr" style="grid-column:1;grid-row:5">2008</div>
+      <div class="yr" style="grid-column:1;grid-row:6">2009</div>
+      <div class="yr" style="grid-column:1;grid-row:7">2010</div>
+      <div class="yr" style="grid-column:1;grid-row:8">2011</div>
+      <div class="yr" style="grid-column:1;grid-row:9">2012</div>
+      <div class="yr" style="grid-column:1;grid-row:10">2013</div>
+      <div class="bar helio dark" style="grid-column:2;grid-row:4 / 11"><span class="org">HelioVolt Corp.</span><span class="role">Process Engineer / Data Analyst</span></div>
+
+      <div class="yr" style="grid-column:1;grid-row:11">2014</div>
+      <div class="yr" style="grid-column:1;grid-row:12">2015</div>
+      <div class="yr" style="grid-column:1;grid-row:13">2016</div>
+      <div class="yr" style="grid-column:1;grid-row:14 / 16">2017</div>
+      <div class="bar durcon" style="grid-column:2;grid-row:11 / 15"><span class="org">DURCON</span><span class="role">Manufacturing Engineer &amp; Industrial Automation Lead</span></div>
+
+      <div class="yr" style="grid-column:1;grid-row:16">2018</div>
+      <div class="yr" style="grid-column:1;grid-row:17">2019</div>
+      <div class="yr" style="grid-column:1;grid-row:18">2020</div>
+      <div class="bar pattern" style="grid-column:2;grid-row:15 / 19"><span class="org">Pattern Energy</span><span class="role">Senior Data Scientist</span></div>
+
+      <div class="yr" style="grid-column:1;grid-row:19">2021</div>
+      <div class="yr" style="grid-column:1;grid-row:20">2022</div>
+      <div class="yr" style="grid-column:1;grid-row:21 / 23">2023</div>
+      <div class="bar edp" style="grid-column:2;grid-row:19 / 22"><span class="org">EDP Renewables</span><span class="role">Data Science Mgr / Innovation Lead</span></div>
+
+      <div class="yr" style="grid-column:1;grid-row:23">2024</div>
+      <div class="bar ci dark" style="grid-column:2;grid-row:22 / 24"><span class="org">Clean Incentive</span><span class="role">Founder &amp; CEO</span></div>
+
+      <div class="yr" style="grid-column:1;grid-row:24">2025</div>
+      <div class="yr" style="grid-column:1;grid-row:25">2026</div>
+      <div class="duo" style="grid-column:2;grid-row:24 / 26">
+        <div class="bar ci dark"><span class="org">Clean Incentive</span><span class="role">Founder &amp; CEO</span></div>
+        <div class="bar pattern span2"><span class="org">Pattern Energy</span><span class="role">HIVE Contractor</span></div>
+        <div class="bar bw"><span class="org">Brightwire AI</span><span class="role">Co-Founder &amp; CEO</span></div>
+      </div>
+    </div>
   </section>
 
   <main class="wrap">
@@ -100,24 +72,16 @@
       <header class="job-head">
         <div>
           <h3>Co-Founder &amp; CEO</h3>
-          <p class="org"><a href="https://brightwire.ai/">Brightwire AI</a> · Houston, TX</p>
+          <p class="org"><a href="https://brightwire.ai/">Brightwire AI, LLC</a> · Houston, TX</p>
         </div>
-        <p class="dates">2026</p>
+        <p class="dates">March 2026–Present</p>
       </header>
       <ul>
-        <li>Partner with energy operators on managed AI, combining practical AI work with power markets and asset operations.</li>
-        <li>Decide where AI belongs, put governance around it, and move workflows that touch trading, dispatch, maintenance, or plant operations into production.</li>
-        <li>Deploy that foundation inside the customer’s own cloud, around the identity, data, and tools they already use, instead of a single-vendor platform subscription.</li>
-        <li>Run agent governance for access, cost, audit, and policy, with department agent teams doing the work.</li>
-        <li>Stay through discover, implement, expand, and maintain, rather than handing off a roadmap.</li>
+        <li>Founded Brightwire, a managed AI firm for energy companies. Engagements start with read-only access to existing data and expand into reporting, workflow agents, and supervised actions.</li>
+        <li>Designed and built Axle, the platform Brightwire runs and sells. Each customer gets an isolated environment where AI agents work against that customer’s own data and tools, with access governed rather than open.</li>
+        <li>Lead architecture and delivery for energy analytics and AI adoption work, including operations reporting and the design of an AI-first data architecture.</li>
+        <li>Kept pre-existing Brightwire tools and the Axle platform as Brightwire products. Customer data and the configurations built for a customer stay with that customer.</li>
       </ul>
-      <aside class="axle">
-        <p class="axle-kicker">Platform · Open source coming</p>
-        <h4>Axle</h4>
-        <p>Hub-and-spoke platform for governed agent teams. A hub governs many spokes. Each spoke is a team of AI agents connected to one organization’s data and tools.</p>
-        <p>The hub keeps central control of security, guardrails, skills, cost, and integrations in deterministic software. Spoke owners shape their own team without being able to weaken those controls.</p>
-        <p>The same platform ships three ways: Brightwire-operated cloud, an enterprise install in the customer’s tenant, and an open-source framework.</p>
-      </aside>
     </article>
 
     <article class="job">
