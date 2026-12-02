@@ -133,17 +133,18 @@ h2 {
   text-align: center;
 }
 
+.bar .org,
+.bar .role { color: #fff; }
+
 .bar .role { font-weight: 500; }
 
-.dark { color: #1c1917; }
-
 .txst { background: #505050; }
-.solar { background: #ffa500; }
-.helio { background: #ffc107; }
+.solar { background: #c45c00; }
+.helio { background: #8a6500; }
 .durcon { background: #9c27b0; }
 .pattern { background: #009688; }
 .edp { background: #2196f3; }
-.ci { background: #4caf50; }
+.ci { background: #2e7d32; }
 .bw { background: #2e8b57; }
 
 .duo {
